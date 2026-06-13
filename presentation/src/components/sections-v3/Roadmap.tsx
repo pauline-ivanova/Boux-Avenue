@@ -14,7 +14,7 @@ export function Roadmap() {
         </p>
       </div>
 
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
         {/* Month 1 */}
         <div className="relative">
           <div className="absolute -left-3 top-1 w-5 h-5 rounded-full bg-white border-2 border-zinc-200 flex items-center justify-center">

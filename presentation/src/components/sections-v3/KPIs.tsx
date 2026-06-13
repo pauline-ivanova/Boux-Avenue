@@ -43,7 +43,7 @@ export function KPIs() {
         </p>
       </div>
 
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
         {kpis.map((kpi, i) => (
           <div key={i} className="p-4 border border-zinc-200 rounded-2xl bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md group flex flex-col justify-start">
             <div className={`w-10 h-10 rounded-xl bg-zinc-100 flex items-center justify-center shrink-0 mb-3 transition-colors duration-300 ${kpi.colorClass}`}>

@@ -17,7 +17,7 @@ export function MarketReality() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-        <div className="lg:col-span-7 grid grid-cols-2 gap-4">
+        <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4">
           {/* JD Sports */}
           <div className="flex flex-col gap-3 p-4 rounded-2xl border border-zinc-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
             <div className="w-10 h-10 rounded-xl bg-zinc-50 flex items-center justify-center shrink-0 border border-zinc-100 overflow-hidden p-1.5">

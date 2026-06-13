@@ -9,12 +9,12 @@ export function Evidence({ title, description, imageSrc }: { title: string; desc
   if (imageSrc) {
     return (
       <>
-        <div className="flex flex-col gap-2 w-full">
+        <div className="flex flex-col gap-4 w-full">
           {/* Text is now the primary focus, placed above the image */}
-          <div className="space-y-1 px-1">
+          <div className="space-y-2 px-1">
             <h4 className="type-card-title font-bold text-zinc-900">{title}</h4>
             {description && (
-              <p className="type-small text-zinc-600 leading-snug">
+              <p className="type-small text-zinc-600 leading-relaxed">
                 {description}
               </p>
             )}
